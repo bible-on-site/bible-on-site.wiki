@@ -13,7 +13,7 @@ You'll need the following tools:
 - [Git](https://git-scm.com)
 - [Node.JS](https://nodejs.org), version == 22.13.0
   - If using `nvm`, consider updating your default node installation with `nvm alias default <VERSION>`
-- [Python](https://www.python.org/downloads/) == 3.13.1
+- [Python](https://www.python.org/downloads/) == [3.12.3, 3.13.1]
   - Make sure `python` can run from a command line prompt without error
   - Your Python version may not come with all the proper utilities, it is recommended to install the `setuptools` package (`pip install setuptools`) otherwise you may get difficult to debug errors.
 - [MySQL](https://dev.mysql.com/downloads) == 8.4
