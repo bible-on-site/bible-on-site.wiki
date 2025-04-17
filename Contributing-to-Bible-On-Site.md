@@ -11,7 +11,7 @@ In order to download necessary tools, clone the repository, and install dependen
 You'll need the following tools:
 
 - [Git](https://git-scm.com)
-- [Node.JS](https://nodejs.org), version `>=22.x`
+- [Node.JS](https://nodejs.org), version == 22.13.0
   - If using `nvm`, consider updating your default node installation with `nvm alias default <VERSION>`
 - [Python](https://www.python.org/downloads/) == 3.13.1
   - Make sure `python` can run from a command line prompt without error
