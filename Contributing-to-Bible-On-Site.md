@@ -21,7 +21,7 @@ You'll need the following tools:
 For API development, you'll also need:
 - [Rust](https://www.rust-lang.org/) == 1.84.1
 
-For App development you'll also need:
+For App development, you'll also need:
 - Android Toolset
   The easiest way to install the following is from the SDK Manager which is integrated in [Android Studio]()
   - SDK Platform - Android 15.0 ("VanillaIcCream") - API Level 35
@@ -41,6 +41,13 @@ For App development you'll also need:
 - From project's root execute `npm i`
 - From `./devops` execute `npm i`
 - From `./devops` execute `npm run setup_dev_env`
+
+### VSCode
+
+- Install recommended extensions:
+
+![image](https://github.com/user-attachments/assets/3baadb90-5a56-44bc-b109-c1de9309edf4)
+
 
 
 
