@@ -35,7 +35,7 @@ For App development, you'll also need:
   - `dotnet workload install maui`
 
 For website e2e/perf tests and API testing you'll also need:
-- Playwright
+- [Playwright](https://playwright.dev/)
   - `npx playwright install`
 
 ## Setting up development environment
