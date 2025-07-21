@@ -34,6 +34,10 @@ For App development, you'll also need:
 - MAUI Toolset
   - `dotnet workload install maui`
 
+For website e2e/perf tests and API testing you'll also need:
+- Playwright
+  - `npx playwright install`
+
 ## Setting up development environment
 
 - (Fork if you want to send PRs)
