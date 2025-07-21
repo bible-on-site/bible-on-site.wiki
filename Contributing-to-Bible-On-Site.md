@@ -48,6 +48,14 @@ For App development, you'll also need:
 
 ![image](https://github.com/user-attachments/assets/3baadb90-5a56-44bc-b109-c1de9309edf4)
 
+### Playwright
+- Navigate to Playwright view
+<img width="185" height="49" alt="image" src="https://github.com/user-attachments/assets/20fd5634-0def-480f-8afd-a47070a5c717" />
 
+- Hit the configs configuration button
+<img width="433" height="85" alt="image" src="https://github.com/user-attachments/assets/0f5f69aa-5f1d-4c1c-b92b-6bd60de11b58" />
+
+- Check the following configs:
+<img width="517" height="138" alt="image" src="https://github.com/user-attachments/assets/ff29a7d1-9124-4562-9f55-5b5963c4dc96" />
 
 
