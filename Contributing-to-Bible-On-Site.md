@@ -49,6 +49,12 @@ For App development, you'll also need:
 ![image](https://github.com/user-attachments/assets/3baadb90-5a56-44bc-b109-c1de9309edf4)
 
 ### Playwright
+- Install Playwright's chromium
+
+<img width="504" height="75" alt="image" src="https://github.com/user-attachments/assets/ac703ff6-a3df-4818-b484-34e9bb33c14a" /><br>
+
+<img width="509" height="114" alt="image" src="https://github.com/user-attachments/assets/5cc379db-28b8-4111-a69f-fe7b3a7e2414" />
+
 - Navigate to Playwright view
 <img width="185" height="49" alt="image" src="https://github.com/user-attachments/assets/20fd5634-0def-480f-8afd-a47070a5c717" />
 
